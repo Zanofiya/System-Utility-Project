@@ -1,0 +1,31 @@
+===== Simple Command Runner =====
+
+Enter Command:
+dir
+
+Output:
+Displays all files and folders
+
+--------------------------------
+
+Enter Command:
+ipconfig
+
+Output:
+Displays network information
+
+--------------------------------
+
+Enter Command:
+wrongcommand
+
+Output:
+Error: Invalid Command or Execution Failed.
+
+--------------------------------
+
+Enter Command:
+exit
+
+Output:
+Exiting Program...
